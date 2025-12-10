@@ -1,0 +1,131 @@
+/* ====== Font & Reset ====== */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+/* ====== Navbar ====== */
+.navbar {
+  background-color: #2e2e2e;
+  font-family: 'Katibeh', cursive;
+  font-size: 22px;
+}
+
+.navbar-brand {
+  font-family: 'jockey one', sans-serif;
+  font-size: 38px;
+  font-weight: bold;
+  margin-right: 80px; /* kalau mau agak geser kiri */
+}
+
+.navbar-brand:hover{
+    color: #d762f2 !important;
+}
+
+.navbar .nav-link {
+  font-family: 'Katibeh', sans-serif;
+  font-size: 38px;
+  transition: color 0.3s;
+  margin-right: 80px;
+}
+
+.navbar .nav-link:hover {
+  color: #4eee9b !important;
+}
+
+/* ====== Hero Section ====== */
+.hero {
+  background-color: #1e1e2f;
+  color: white;
+  font-family: 'Jockey One', cursive;
+}
+
+.hero h2 {
+  font-size: 48px;
+}
+
+.hero p {
+  font-size: 26px;
+}
+
+/* ====== Judul Bagian ====== */
+.section-title {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 30px;
+  margin-right: 0px;
+}
+
+/* ====== Gambar Film ====== */
+.img-fluid {
+  max-height: 400px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.img-fluid:hover {
+  transform: scale(1.05);
+}
+
+/* ====== Judul & Rating ====== */
+h6 {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 20px;
+}
+
+p {
+  font-family: 'Jockey One', sans-serif;
+  font-size: 24px;
+}
+
+/* ====== Footer ====== */
+
+/* Footer */
+footer {
+  background-color: #252236;
+  color: white;
+  font-family: 'Katibeh', cursive;
+  font-size: 20px;
+}
+
+footer p {
+  font-size: 38px;
+  font-family: 'Katibeh', cursive;
+  color: white;
+  margin: 0;
+}
+
+.footer-link{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 38px;
+    font-family: 'Katibeh', cursive;
+}
+
+.footer-link:hover {
+  color: #f5c518; /* kuning emas */
+  text-decoration: underline;
+}
+
+/* Hero section */
+section.text-center h2 {
+  font-family: 'Katibeh', cursive;
+  font-size: 40px;
+}
+
+section.text-center p {
+  font-family: 'Katibeh', cursive;
+  font-size: 24px;
+}
+
+/* Layout agar footer tetap di bawah */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.content-wrapper {
+  min-height: calc(100vh - 60px); /* 100vh dikurangi tinggi footer */
+  padding-bottom: 20px; /* Jaga jarak dari footer */
+}
